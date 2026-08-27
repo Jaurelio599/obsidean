@@ -1,0 +1,8 @@
+# Ignorar el estado del espacio de trabajo (pestañas, ancho de paneles)
+.obsidian/workspace.json
+.obsidian/workspace
+
+# Archivos del sistema operativo (recomendado)
+.DS_Store
+Thumbs.db
+desktop.ini
